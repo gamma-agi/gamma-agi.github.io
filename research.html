@@ -234,6 +234,97 @@
     </div>
   </div>
 
+      <!-- ── DuplexSpeechBench-Document Grounding ───────────────────── -->
+  <div class="paper-row-wrap" data-theme="speech" data-venue="preprint" data-year="2026" role="listitem">
+    <div class="paper-row" tabindex="0" role="button" aria-expanded="false">
+      <div class="paper-row-venue">
+        <span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span>
+      </div>
+      <div class="paper-row-main">
+        <div class="paper-row-title serif">DuplexSpeechBench-Document Grounding: Benchmarking Document Grounding and Hallucinations in Voice Agents</div>
+        <div class="paper-row-authors">Puneet Mathur, Nedim Lipka, Zeyu Jin, Dinesh Manocha</div>
+        <div class="paper-row-tags">
+          <span class="tag">Benchmarks</span>
+          <span class="tag">Voice Agents</span>
+          <span class="tag">Hallucination</span>
+        </div>
+      </div>
+      <div class="paper-row-chevron">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+    <div class="paper-expand">
+      <div class="paper-abstract">
+        A benchmark (DSB-DG) for how well full-duplex voice agents ground their responses in external documents across five professional domains. It probes three failure modes — accuracy as document length grows, retention of document facts over multi-turn dialogue, and whether re-injecting context curbs conversational drift. Across cascaded, proprietary full-duplex, and open-weight speech-to-speech systems, cascaded pipelines ground most accurately while open-weight systems collapse more sharply and generate more unsupported content.
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2610.00316" class="paper-link" target="_blank" rel="noopener">arXiv</a>
+        <a href="http://dsb-dg.github.io/" class="paper-link" target="_blank" rel="noopener">Project</a>
+      </div>
+    </div>
+  </div>
+
+      <!-- ── APEX-Voice ────────────────────────────────────────────── -->
+  <div class="paper-row-wrap" data-theme="speech" data-venue="preprint" data-year="2026" role="listitem">
+    <div class="paper-row" tabindex="0" role="button" aria-expanded="false">
+      <div class="paper-row-venue">
+        <span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span>
+      </div>
+      <div class="paper-row-main">
+        <div class="paper-row-title serif">APEX-Voice: Can Voice Agents Complete Professional Workflows Through Full-Duplex Interaction</div>
+        <div class="paper-row-authors">Puneet Mathur, Dinesh Manocha</div>
+        <div class="paper-row-tags">
+          <span class="tag">Benchmarks</span>
+          <span class="tag">Voice Agents</span>
+          <span class="tag">Agentic</span>
+        </div>
+      </div>
+      <div class="paper-row-chevron">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+    <div class="paper-expand">
+      <div class="paper-abstract">
+        A benchmark of 120 interactive professional workflows across ten work types — form completion, negotiation, interviewing, and more — where agents operate in a simulated, stateful environment with tools and a scripted user. Systems are scored on both the accuracy of the final artifact and whether they reach the correct end state through a valid process. Across five frontier real-time voice agents none exceeds 25% Pass@1, with stateful coordination the main failure point and performance dropping further on tasks needing more knowledge retrieval or mid-speech corrections.
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2609.34973" class="paper-link" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://apex-voice.github.io/" class="paper-link" target="_blank" rel="noopener">Project</a>
+        <a href="https://huggingface.co/datasets/puneetUMD/APEX-Voice" class="paper-link" target="_blank" rel="noopener">Dataset</a>
+      </div>
+    </div>
+  </div>
+
+      <!-- ── FD-VAD ────────────────────────────────────────────────── -->
+  <div class="paper-row-wrap" data-theme="speech" data-venue="preprint" data-year="2026" role="listitem">
+    <div class="paper-row" tabindex="0" role="button" aria-expanded="false">
+      <div class="paper-row-venue">
+        <span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span>
+      </div>
+      <div class="paper-row-main">
+        <div class="paper-row-title serif">FD-VAD: Semantic Endpoint Detection for Streaming Full-Duplex Speech</div>
+        <div class="paper-row-authors">Puneet Mathur, Dinesh Manocha</div>
+        <div class="paper-row-tags">
+          <span class="tag">Speech</span>
+          <span class="tag">Full-Duplex</span>
+          <span class="tag">Streaming</span>
+        </div>
+      </div>
+      <div class="paper-row-chevron">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+    <div class="paper-expand">
+      <div class="paper-abstract">
+        Frames semantic endpoint detection — deciding when a speaker has finished a conversational turn — as a causal audio-language reasoning task. FD-VAD is an ASR-free streaming model combining a frozen speech encoder, a lightweight adapter, and a parameter-efficiently tuned language model. On the TurnBench dev set it reports the highest end-of-turn recall among qualifying systems (0.853 at FP ≤ 0.10) in a zero-shot setting.
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2609.35791" class="paper-link" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://fd-vad.github.io/" class="paper-link" target="_blank" rel="noopener">Project</a>
+      </div>
+    </div>
+  </div>
+
       <!-- ── DuplexSpeechBench-IFEval ──────────────────────────────── -->
   <div class="paper-row-wrap" data-theme="speech" data-venue="preprint" data-year="2026" role="listitem">
     <div class="paper-row" tabindex="0" role="button" aria-expanded="false">
@@ -259,6 +350,8 @@
       </div>
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2609.03423" class="paper-link" target="_blank" rel="noopener">arXiv</a>
+        <a href="http://dsb-ifeval.github.io/" class="paper-link" target="_blank" rel="noopener">Project</a>
+        <a href="https://huggingface.co/datasets/puneetUMD/DSB-IFEval" class="paper-link" target="_blank" rel="noopener">Dataset</a>
       </div>
     </div>
   </div>
