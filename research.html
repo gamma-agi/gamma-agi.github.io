@@ -27,6 +27,7 @@
       <a href="people.html"   class="nav-link">People</a>
       <a href="index.html#updates" class="nav-link">Updates</a>
       <a href="events.html"  class="nav-link">Events</a>
+      <a href="index.html#articles" class="nav-link">Articles</a>
       <button class="theme-toggle" aria-label="Toggle theme"></button>
       <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -38,6 +39,7 @@
     <a href="people.html"   class="nav-link">People</a>
     <a href="index.html#updates" class="nav-link">Updates</a>
     <a href="events.html"  class="nav-link">Events</a>
+    <a href="index.html#articles" class="nav-link">Articles</a>
   </div>
 </nav>
 
@@ -114,6 +116,67 @@
 
   <div id="papers-empty" class="papers-empty">
     No papers match the selected filters.
+  </div>
+
+      <!-- ── What Should World Models Forget ────────────────────────── -->
+  <div class="paper-row-wrap" data-theme="multimodal" data-venue="NeurIPS" data-year="2026" role="listitem">
+    <div class="paper-row" tabindex="0" role="button" aria-expanded="false">
+      <div class="paper-row-venue">
+        <span class="venue-badge">NeurIPS 2026</span>
+        <span class="spotlight-badge">Continual World Models Workshop</span>
+      </div>
+      <div class="paper-row-main">
+        <div class="paper-row-title serif">What Should World Models Forget? Stratified Retention for Continual Adaptation</div>
+        <div class="paper-row-authors">Nishit Anand, Ramani Duraiswami, Dinesh Manocha</div>
+        <div class="paper-row-tags">
+          <span class="tag">World Models</span>
+          <span class="tag">Continual Learning</span>
+          <span class="tag">Adaptation</span>
+        </div>
+      </div>
+      <div class="paper-row-chevron">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+    <div class="paper-expand">
+      <div class="paper-abstract">
+        World models should not be judged like standard continual learners: because the environment they predict changes over time, outdated knowledge should be discarded rather than preserved. The paper proposes stratified retention by invariance timescale — fundamental invariants such as physics and object permanence are never revised, while instance-level facts update as soon as the environment changes — and introduces "differential retention," reporting invariant regression and revision latency side by side rather than collapsing them into a single score.
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2610.03713" class="paper-link" target="_blank" rel="noopener">arXiv</a>
+      </div>
+    </div>
+  </div>
+
+      <!-- ── Learning Illumination Control in Diffusion Models ───────── -->
+  <div class="paper-row-wrap" data-theme="multimodal" data-venue="ICLR" data-year="2026" role="listitem">
+    <div class="paper-row" tabindex="0" role="button" aria-expanded="false">
+      <div class="paper-row-venue">
+        <span class="venue-badge">ICLR 2026</span>
+        <span class="spotlight-badge">ReALM-GEN Workshop</span>
+      </div>
+      <div class="paper-row-main">
+        <div class="paper-row-title serif">Learning Illumination Control in Diffusion Models</div>
+        <div class="paper-row-authors">Nishit Anand, Manan Suri, Christopher Metzler, Dinesh Manocha, Ramani Duraiswami</div>
+        <div class="paper-row-tags">
+          <span class="tag">Diffusion Models</span>
+          <span class="tag">Relighting</span>
+          <span class="tag">Generation</span>
+        </div>
+      </div>
+      <div class="paper-row-chevron">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </div>
+    </div>
+    <div class="paper-expand">
+      <div class="paper-abstract">
+        An open-source pipeline that teaches diffusion models to adjust lighting in images. Training triplets are built from well-lit photos, each pairing a darkened input, a natural-language lighting instruction, and a target image. The fine-tuned model outperforms SD 1.5, SDXL, and FLUX.1-dev baselines on perceptual similarity, structural similarity, and identity preservation.
+      </div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2604.24877" class="paper-link" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://nishitanand.github.io/relighting-diffusion-website" class="paper-link" target="_blank" rel="noopener">Project</a>
+      </div>
+    </div>
   </div>
 
       <!-- ── SEA-LM ────────────────────────────────────────────────── -->
@@ -1157,7 +1220,6 @@
       </div>
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2501.00398" class="paper-link" target="_blank" rel="noopener">arXiv</a>
-        <a href="https://github.com/nishitanand/TSPE" class="paper-link" target="_blank" rel="noopener">Code</a>
       </div>
     </div>
   </div>
