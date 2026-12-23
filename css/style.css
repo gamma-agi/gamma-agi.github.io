@@ -1787,3 +1787,14 @@ section { padding: 52px 0; }
 @media (min-width: 901px) and (max-height: 780px) { .pill-dl-num { font-size: 12.5px; line-height: 1; } .pill-dl { line-height: 1; } .resource-pill { row-gap: 1px; } }
 @media (max-width: 600px) { .pill-dl-num { font-size: 14px; } }
 .pill-name { letter-spacing: -0.012em; }
+
+/* ── Home page: top bar spans the full width, aligned with the hero and tiles ── */
+.home .nav-inner { max-width: none; padding: 0 28px; }
+.home .nav-right .theme-toggle { margin-right: 0; }
+@media (max-width: 900px) { .home .nav-inner { padding: 0 24px; } }
+@media (max-width: 600px) { .home .nav-inner { padding: 0 16px; } }
+
+/* ── Narrow phones: longer lab name, so drop the UMD text in the bar ── */
+@media (max-width: 480px) {
+  .nav-sep, .nav-umd { display: none; }
+}
