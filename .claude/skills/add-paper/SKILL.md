@@ -70,10 +70,11 @@ If it has Hugging Face repos, add them as `data-hf` (see step 7).
 Add a `timeline-item` at the top of the "Releases" column with
 `<span class="timeline-date">Mon YYYY</span>`, a one-sentence summary, the
 optional logo, the arXiv link, and `Project page ↗`.
+Write it as `<Name> released: a ...` with a colon after "released". Use no em dashes or semicolons anywhere in Releases.
 
 ## 5. index.html: Updates → Conference Acceptances (only on acceptance)
 
-Bump the count in the matching `🎉 <strong>N</strong> papers accepted at …` line,
+Bump the count in the matching `<strong>N</strong> papers accepted at …` line,
 or add a new `accept-item` at the top. Then also:
 - change the venue badge in the research row (step 1), its `data-venue`, and the
   carousel card in all three sets (step 2).

@@ -718,7 +718,7 @@ section + section { border-top: 1px solid var(--border); }
 /* ── Updates: two independent columns ─────────────────────────── */
 /* Updates spans a bit wider than the standard container to give the two
    columns more breathing room. */
-#updates .container { max-width: 1440px; }
+#updates .container { max-width: 1200px; }
 
 .updates-cols {
   display: grid;
@@ -1798,3 +1798,13 @@ section { padding: 52px 0; }
 @media (max-width: 480px) {
   .nav-sep, .nav-umd { display: none; }
 }
+
+/* ── Full-width container: same edges as the hero tiles ───────── */
+.container--wide { max-width: none; padding: 0 28px; }
+@media (max-width: 900px) { .container--wide { padding: 0 24px; } }
+@media (max-width: 600px) { .container--wide { padding: 0 16px; } }
+
+/* ── Updates: Releases gets the larger share of the width ─────── */
+.updates-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr); gap: 48px; }
+@media (max-width: 1100px) { .updates-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 36px; } }
+@media (max-width: 900px) { .updates-cols { grid-template-columns: 1fr; gap: 28px; } }
