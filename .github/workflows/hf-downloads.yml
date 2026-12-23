@@ -16,11 +16,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python scripts/update_hf_downloads.py
+      - uses: actions/checkout@v5
+      - run: python3 scripts/update_hf_downloads.py
       - name: Commit if changed
         run: |
           git add data/hf-downloads.json

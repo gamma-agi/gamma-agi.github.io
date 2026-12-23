@@ -18,7 +18,7 @@
 
     var W = canvas.clientWidth  || 600;
     var H = canvas.clientHeight || 700;
-    renderer.setSize(W, H);
+    renderer.setSize(W, H, false);
 
     /* ── Scene & Camera ───────────────────────────────────────── */
     var scene  = new THREE.Scene();
@@ -26,9 +26,20 @@
     camera.position.set(0, 2.2, 7.0);
     camera.lookAt(0, 0, 0);
 
+    // In a narrow box, pull the camera back so the whole wave still fits.
+    function fitCamera(w, h) {
+      camera.aspect = w / h;
+      var hHalf = Math.atan(Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect);
+      var dist  = Math.max(7.0, (9.0 * 0.5 * 0.92) / Math.tan(hHalf));  // edges fade out, so a slight crop is fine
+      camera.position.set(0, 2.2 * dist / 7.0, dist);
+      camera.lookAt(0, 0, 0);
+      camera.updateProjectionMatrix();
+    }
+    fitCamera(W, H);
+
     /* ── Beat parameters ──────────────────────────────────────── */
     var N_LINES = 38;    // lines stacked in depth
-    var N_PTS   = 320;   // sample points per line
+    var N_PTS   = (canvas.clientWidth || 600) < 500 ? 160 : 320;   // sample points per line (fewer on small screens)
     var W_SPAN  = 9.0;   // horizontal extent (world units)
     var D_SPAN  = 5.5;   // depth of the z-stack
 
@@ -89,7 +100,7 @@
     window.addEventListener('mousemove', function (e) {
       targetX = (e.clientX / window.innerWidth  - 0.5) * 2.0;
       targetY = (e.clientY / window.innerHeight - 0.5) * 2.0;
-    });
+    }, { passive: true });
 
     /* ── Wave update ──────────────────────────────────────────── */
     function updateWave(time) {
@@ -125,9 +136,11 @@
 
     /* ── Animation loop ───────────────────────────────────────── */
     var clock = 0;
+    var running = false;
+    var onScreen = true;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    function animate() {
-      requestAnimationFrame(animate);
+    function frame() {
       clock += 0.013;
 
       // Smooth mouse lerp for parallax
@@ -141,7 +154,29 @@
       renderer.render(scene, camera);
     }
 
-    animate();
+    function animate() {
+      if (!onScreen || document.hidden) { running = false; return; }
+      frame();
+      requestAnimationFrame(animate);
+    }
+    function start() {
+      if (still) { frame(); return; }          // one static frame
+      if (!running) { running = true; requestAnimationFrame(animate); }
+    }
+
+    clock = 1.2;   // start mid-beat so the static frame has shape
+    start();
+
+    // Pause while the hero is scrolled out of view or the tab is hidden.
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        onScreen = entries[0].isIntersecting;
+        if (onScreen) start();
+      }).observe(canvas);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) start();
+    });
 
     /* ── Theme change ─────────────────────────────────────────── */
     document.addEventListener('themechange', function (e) {
@@ -155,14 +190,16 @@
     });
 
     /* ── Resize ───────────────────────────────────────────────── */
-    window.addEventListener('resize', function () {
+    function resize() {
       var w = canvas.clientWidth;
       var h = canvas.clientHeight;
       if (!w || !h) return;
-      camera.aspect = w / h;
-      camera.updateProjectionMatrix();
-      renderer.setSize(w, h);
-    });
+      renderer.setSize(w, h, false);
+      fitCamera(w, h);
+      if (still) frame();
+    }
+    if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas);
+    else window.addEventListener('resize', resize);
   }
 
   if (typeof THREE !== 'undefined') {

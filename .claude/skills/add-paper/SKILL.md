@@ -56,7 +56,13 @@ when adding one, drop the oldest from all three sets.
 
 `.hero-pill-row` → "Open Models" or "Datasets". Add a `resource-pill` at the
 front of the right list. Link the project page, or HF if there is no page.
-`pill-desc` is a 2–4 word description.
+Every tile starts with a logo `<img class="pill-logo" src="assets/model_logos/<name>.webp" alt="" width="32" height="32" loading="lazy" decoding="async">` placed before `pill-name`.
+Make the logo a WebP of at most 128px on its longest side, trimmed to the artwork with no white box (PIL: knock out the background, crop to the alpha bbox, `thumbnail((128,128))`, save as WEBP).
+If the project has no logo, use `assets/model_logos/gamma_lab.webp` with the extra class `pill-logo--lab`.
+All tiles share one 5-column grid (`hero-pill-list--wide`), so they are the same width. The hero and the tiles must still fit above the fold at 1440×780 and 1366×650; check this before pushing.
+Use the full model name in `pill-name` (e.g. "Audio Flamingo 3", not "AF3").
+`pill-desc` is a one-line description of at most about 45 characters (e.g. "Text+video-to-music generation model").
+Longer text is cut off with "…", because both lists use `hero-pill-list--wide`.
 If it has Hugging Face repos, add them as `data-hf` (see step 7).
 
 ## 4. index.html: Updates → Releases timeline (new release or preprint)

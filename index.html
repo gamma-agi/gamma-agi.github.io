@@ -11,7 +11,7 @@
     (function(){var t=localStorage.getItem('gamma-theme');if(!t)t=window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=20261223">
+  <link rel="stylesheet" href="css/style.css?v=20261224n">
 </head>
 <body>
 
@@ -46,52 +46,23 @@
 
 <main>
 
+<div class="first-screen">
 <!-- ── Hero ───────────────────────────────────────────────────── -->
 <section class="hero" aria-label="Introduction">
   <div class="hero-text">
-    <span class="hero-overline">Audio General Intelligence</span>
+    <span class="hero-overline">GAMMA Audio Group</span>
     <h1 class="hero-title serif">
-      <strong>Open models</strong> that listen,
-      <em>understand</em>, and reason about
-      <strong>all&nbsp;sound</strong>
+      <strong>Advancing</strong> <span style="white-space:nowrap">Open-source</span>
+      <em>Audio General Intelligence</em>
     </h1>
     <p class="hero-desc">
       GAMMA Lab at the University of Maryland builds AI systems that reason deeply
       about speech, music, and the acoustic world — developing open benchmarks,
       models, and methods that advance the science of auditory intelligence.
     </p>
-    <div class="hero-pill-groups">
-      <div class="hero-pill-row">
-        <span class="hero-pill-label">Open Models</span>
-        <div class="hero-pill-list">
-          <a href="https://vibe-text-video-to-music-generation.github.io/vibe/" class="resource-pill" data-hf="models/aryanvibhosale/vibe" target="_blank" rel="noopener"><span class="pill-name">VIBE</span><span class="pill-desc">Text+video-to-music model</span></a>
-          <a href="https://kaousheik-26.github.io/tempo" class="resource-pill" data-hf="models/Kaousheik/tempo-rl-multitask models/Kaousheik/tempo-rl-singletask-music models/Kaousheik/tempo-sft-stage1 models/Kaousheik/tempo-sft-stage1-2 models/Kaousheik/tempo-sft-stage2-realonly models/Kaousheik/tempo-ablation-naive models/Kaousheik/tempo-ablation-loss models/Kaousheik/tempo-ablation-projector models/Kaousheik/tempo-ablation-both" target="_blank" rel="noopener"><span class="pill-name">TEMPO</span><span class="pill-desc">Audio timestamping model</span></a>
-          <a href="https://avflamingo.pages.dev/" class="resource-pill" data-hf="models/nvidia/nemotron-labs-audio-visual-flamingo-hf" target="_blank" rel="noopener"><span class="pill-name">AV-Flamingo</span><span class="pill-desc">AV-LLM</span></a>
-          <a href="https://afnext-umd-nvidia.github.io/" class="resource-pill" data-hf="models/nvidia/audio-flamingo-next-hf models/nvidia/audio-flamingo-next-think-hf models/nvidia/audio-flamingo-next-captioner-hf" target="_blank" rel="noopener"><span class="pill-name">AF-Next</span><span class="pill-desc">LALM</span></a>
-          <a href="https://musicflamingo-nv-umd.github.io/" class="resource-pill" data-hf="models/nvidia/music-flamingo-hf models/nvidia/music-flamingo-2601-hf models/nvidia/music-flamingo-think-2601-hf" target="_blank" rel="noopener"><span class="pill-name">Music Flamingo</span><span class="pill-desc">Music LLM</span></a>
-          <a href="https://arxiv.org/abs/2507.08128" class="resource-pill" data-hf="models/nvidia/audio-flamingo-3 models/nvidia/audio-flamingo-3-hf models/nvidia/audio-flamingo-3-chat" target="_blank" rel="noopener"><span class="pill-name">AF3</span><span class="pill-desc">LALM</span></a>
-          <a href="https://arxiv.org/abs/2503.03983" class="resource-pill" data-hf="models/nvidia/audio-flamingo-2 models/nvidia/audio-flamingo-2-0.5B models/nvidia/audio-flamingo-2-1.5B models/nvidia/audio-flamingo-2-SoundCoT" target="_blank" rel="noopener"><span class="pill-name">AF2</span><span class="pill-desc">LALM</span></a>
-          <a href="https://huggingface.co/spaces/sonalkum/GAMA" class="resource-pill" data-hf="models/sonalkum/GAMA" target="_blank" rel="noopener"><span class="pill-name">GAMA</span><span class="pill-desc">LALM</span></a>
-        </div>
-      </div>
-      <div class="hero-pill-row">
-        <span class="hero-pill-label">Datasets</span>
-        <div class="hero-pill-list">
-          <a href="https://duplexworld.github.io/omni/" class="resource-pill" data-hf="datasets/CentificResearchLab/duplex-world-omni" target="_blank" rel="noopener"><span class="pill-name">DuplexWorld-Omni</span><span class="pill-desc">Audio-visual agent benchmark</span></a>
-          <a href="https://duplexworld.github.io/" class="resource-pill" data-hf="datasets/CentificResearchLab/Duplex-World" target="_blank" rel="noopener"><span class="pill-name">DuplexWorld</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="http://dsb-dg.github.io/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">DuplexSpeechBench</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://huggingface.co/datasets/puneetUMD/APEX-Voice" class="resource-pill" data-hf="datasets/puneetUMD/APEX-Voice" target="_blank" rel="noopener"><span class="pill-name">APEX-Voice</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://huggingface.co/datasets/puneetUMD/DSB-IFEval" class="resource-pill" data-hf="datasets/puneetUMD/DSB-IFEval" target="_blank" rel="noopener"><span class="pill-name">DuplexSpeechBench-IFEval</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://torus-benchmark.github.io/" class="resource-pill" data-hf="datasets/CentificResearchLab/torus" target="_blank" rel="noopener"><span class="pill-name">TORUS</span><span class="pill-desc">Unified-audio benchmark</span></a>
-          <a href="https://huggingface.co/datasets/gamma-lab-umd/counterfactual-av-eval" class="resource-pill" data-hf="datasets/gamma-lab-umd/counterfactual-av-eval" target="_blank" rel="noopener"><span class="pill-name">CounterFactual AV Eval</span><span class="pill-desc">Audio-visual benchmark</span></a>
-          <a href="https://huggingface.co/datasets/aseth125/audio-hallucination-attack" class="resource-pill" data-hf="datasets/aseth125/audio-hallucination-attack" target="_blank" rel="noopener"><span class="pill-name">AHA</span><span class="pill-desc">Audio hallucination benchmark</span></a>
-          <a href="https://huggingface.co/datasets/nvidia/MMOU" class="resource-pill" data-hf="datasets/nvidia/MMOU datasets/sonalkum/MMOU-Videos" target="_blank" rel="noopener"><span class="pill-name">MMOU</span><span class="pill-desc">Omni-modal video benchmark</span></a>
-          <a href="https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro" class="resource-pill" data-hf="datasets/gamma-lab-umd/MMAU-Pro" target="_blank" rel="noopener"><span class="pill-name">MMAU-Pro</span><span class="pill-desc">Audio understanding benchmark</span></a>
-          <a href="https://huggingface.co/datasets/gamma-lab-umd/multivox" class="resource-pill" data-hf="datasets/gamma-lab-umd/multivox" target="_blank" rel="noopener"><span class="pill-name">MultiVox</span><span class="pill-desc">Voice assistant benchmark</span></a>
-          <a href="https://github.com/Sakshi113/mmau" class="resource-pill" data-hf="datasets/gamma-lab-umd/MMAU-test-mini datasets/gamma-lab-umd/MMAU-test" target="_blank" rel="noopener"><span class="pill-name">MMAU</span><span class="pill-desc">Audio understanding benchmark</span></a>
-          <a href="https://github.com/Sreyan88/CompA" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">CompA</span><span class="pill-desc">Audio-language benchmark</span></a>
-        </div>
-      </div>
+    <div class="hero-dl-total" id="hf-total" hidden>
+      <span class="hero-dl-num serif" id="hf-total-num">0</span>
+      <span class="hero-dl-label">All-time downloads of our open models &amp; datasets on Hugging Face</span>
     </div>
   </div>
   <div class="hero-canvas-wrap" aria-hidden="true">
@@ -99,57 +70,87 @@
   </div>
 </section>
 
-<!-- ── Mission ────────────────────────────────────────────────── -->
-<section id="mission" aria-labelledby="mission-label">
-  <div class="container">
-    <span class="section-label" id="mission-label">Our Mission</span>
-    <div class="mission-grid reveal">
+<!-- ── Open models & datasets ───────────────────────────────── -->
+<section class="hero-resources" aria-label="Open models and datasets">
+  <div class="hero-pill-groups">
+    <div class="hero-pill-row">
+      <span class="hero-pill-label">Open Models</span>
+      <div class="hero-pill-list hero-pill-list--models hero-pill-list--wide">
+        <a href="https://vibe-text-video-to-music-generation.github.io/vibe/" class="resource-pill" data-hf="models/aryanvibhosale/vibe" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/vibe.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">VIBE</span><span class="pill-desc">Text+video-to-music generation model</span></a>
+        <a href="https://kaousheik-26.github.io/tempo" class="resource-pill" data-hf="models/Kaousheik/tempo-rl-multitask models/Kaousheik/tempo-rl-singletask-music models/Kaousheik/tempo-sft-stage1 models/Kaousheik/tempo-sft-stage1-2 models/Kaousheik/tempo-sft-stage2-realonly models/Kaousheik/tempo-ablation-naive models/Kaousheik/tempo-ablation-loss models/Kaousheik/tempo-ablation-projector models/Kaousheik/tempo-ablation-both" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">TEMPO</span><span class="pill-desc">Audio LLM for temporal grounding</span></a>
+        <a href="https://avflamingo.pages.dev/" class="resource-pill" data-hf="models/nvidia/nemotron-labs-audio-visual-flamingo-hf" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/av_flamingo.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">AV-Flamingo</span><span class="pill-desc">Audio-visual LLM for long videos</span></a>
+        <a href="https://afnext-umd-nvidia.github.io/" class="resource-pill" data-hf="models/nvidia/audio-flamingo-next-hf models/nvidia/audio-flamingo-next-think-hf models/nvidia/audio-flamingo-next-captioner-hf" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/af_next.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">AF-Next</span><span class="pill-desc">Next-gen large audio-language model</span></a>
+        <a href="https://musicflamingo-nv-umd.github.io/" class="resource-pill" data-hf="models/nvidia/music-flamingo-hf models/nvidia/music-flamingo-2601-hf models/nvidia/music-flamingo-think-2601-hf" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/music_flamingo.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">Music Flamingo</span><span class="pill-desc">Music understanding and reasoning LLM</span></a>
+        <a href="https://arxiv.org/abs/2507.08128" class="resource-pill" data-hf="models/nvidia/audio-flamingo-3 models/nvidia/audio-flamingo-3-hf models/nvidia/audio-flamingo-3-chat" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/af3.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">Audio Flamingo 3</span><span class="pill-desc">Fully open large audio-language model</span></a>
+        <a href="https://arxiv.org/abs/2503.03983" class="resource-pill" data-hf="models/nvidia/audio-flamingo-2 models/nvidia/audio-flamingo-2-0.5B models/nvidia/audio-flamingo-2-1.5B models/nvidia/audio-flamingo-2-SoundCoT" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/af2.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">Audio Flamingo 2</span><span class="pill-desc">Audio-language model for long audio</span></a>
+        <a href="https://huggingface.co/spaces/sonalkum/GAMA" class="resource-pill" data-hf="models/sonalkum/GAMA" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/gama.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">GAMA</span><span class="pill-desc">General-purpose audio-language model</span></a>
+      </div>
+    </div>
+    <div class="hero-pill-row">
+      <span class="hero-pill-label">Datasets</span>
+      <div class="hero-pill-list hero-pill-list--wide">
+        <a href="https://duplexworld.github.io/omni/" class="resource-pill" data-hf="datasets/CentificResearchLab/duplex-world-omni" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/duplex_world_omni.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">DuplexWorld-Omni</span><span class="pill-desc">Audio-visual conversational agent benchmark</span></a>
+        <a href="https://duplexworld.github.io/" class="resource-pill" data-hf="datasets/CentificResearchLab/Duplex-World" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/duplex_world.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">DuplexWorld</span><span class="pill-desc">Voice-agent benchmark</span></a>
+        <a href="http://dsb-dg.github.io/" class="resource-pill" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">DuplexSpeechBench</span><span class="pill-desc">Voice-agent benchmark</span></a>
+        <a href="https://huggingface.co/datasets/puneetUMD/APEX-Voice" class="resource-pill" data-hf="datasets/puneetUMD/APEX-Voice" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">APEX-Voice</span><span class="pill-desc">Voice-agent benchmark</span></a>
+        <a href="https://huggingface.co/datasets/puneetUMD/DSB-IFEval" class="resource-pill" data-hf="datasets/puneetUMD/DSB-IFEval" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">DuplexSpeechBench-IFEval</span><span class="pill-desc">Voice-agent benchmark</span></a>
+        <a href="https://torus-benchmark.github.io/" class="resource-pill" data-hf="datasets/CentificResearchLab/torus" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/torus.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">TORUS</span><span class="pill-desc">Unified-audio benchmark</span></a>
+        <a href="https://huggingface.co/datasets/gamma-lab-umd/counterfactual-av-eval" class="resource-pill" data-hf="datasets/gamma-lab-umd/counterfactual-av-eval" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">CounterFactual AV Eval</span><span class="pill-desc">Audio-visual benchmark</span></a>
+        <a href="https://huggingface.co/datasets/aseth125/audio-hallucination-attack" class="resource-pill" data-hf="datasets/aseth125/audio-hallucination-attack" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">AHA</span><span class="pill-desc">Audio hallucination benchmark</span></a>
+        <a href="https://huggingface.co/datasets/nvidia/MMOU" class="resource-pill" data-hf="datasets/nvidia/MMOU datasets/sonalkum/MMOU-Videos" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/mmou.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">MMOU</span><span class="pill-desc">Omni-modal video benchmark</span></a>
+        <a href="https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro" class="resource-pill" data-hf="datasets/gamma-lab-umd/MMAU-Pro" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/mmau_pro.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">MMAU-Pro</span><span class="pill-desc">Audio understanding benchmark</span></a>
+        <a href="https://huggingface.co/datasets/gamma-lab-umd/multivox" class="resource-pill" data-hf="datasets/gamma-lab-umd/multivox" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">MultiVox</span><span class="pill-desc">Voice assistant benchmark</span></a>
+        <a href="https://github.com/Sakshi113/mmau" class="resource-pill" data-hf="datasets/gamma-lab-umd/MMAU-test-mini datasets/gamma-lab-umd/MMAU-test" target="_blank" rel="noopener"><img class="pill-logo" src="assets/model_logos/mmau.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">MMAU</span><span class="pill-desc">Audio understanding benchmark</span></a>
+        <a href="https://github.com/Sreyan88/CompA" class="resource-pill" target="_blank" rel="noopener"><img class="pill-logo pill-logo--lab" src="assets/model_logos/gamma_lab.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="pill-name">CompA</span><span class="pill-desc">Audio-language benchmark</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ── Mission + Industry collaborations ─────────────────────── -->
+<section id="mission" class="about-row" aria-label="Our mission and industry collaborations">
+  <div class="container about-grid">
+
+    <div class="about-mission" aria-labelledby="mission-label">
+      <span class="section-label" id="mission-label">Our Mission</span>
+      <div class="mission-grid reveal">
 
       <div class="mission-primary">
         <p class="mission-lede serif">
-          Audio General Intelligence — the capacity of AI agents to deeply understand and reason
-          about all types of auditory input, including speech, environmental sounds, and music —
-          is crucial for enabling AI to interact seamlessly and naturally with our world.
+          Audio General Intelligence is the ability of AI to understand and reason about
+          everything it hears: speech, music, and the sounds of the world. Machines cannot
+          truly share our world until they can listen to it.
         </p>
         <p class="mission-body">
-          Despite this importance, audio intelligence has traditionally lagged behind advancements
-          in vision and language processing. This gap arises from significant challenges: limited
-          datasets, the complexity of audio signals, and a shortage of advanced neural architectures
-          and effective training methodologies tailored specifically for audio. Recent breakthroughs
-          in Large Language Models have begun to transform the landscape — offering promising
-          pathways to enhance foundational audio tasks like ASR, cross-modal retrieval, and audio
-          captioning, while giving emergence to new tasks like complex Audio Question Answering.
+          Audio has long trailed vision and language. Data is scarce, signals are dense, and few
+          architectures were built for sound. Large language models changed the picture. They
+          lift classic tasks such as speech recognition, retrieval, and captioning, and they open
+          new ones, like answering hard questions about what was heard.
         </p>
       </div>
 
       <div class="mission-secondary">
         <p class="mission-body">
-          At GAMMA Lab, our mission is to accelerate progress toward Audio General Intelligence
-          through open and accessible innovation. Our flagship Audio Flamingo series — spanning
-          GAMA, AF2, AF3, and now Audio Flamingo Next — features specialized architectures,
-          optimized audio encoders, and meticulously curated alignment datasets that excel in
-          complex reasoning, long-form audio understanding, and hallucination robustness across
-          speech, sound, and music.
+          Our group works to close that gap in the open. Our models, from GAMA through Audio
+          Flamingo 2, 3, and Next, Music Flamingo, and Audio-Visual Flamingo, pair purpose-built
+          audio encoders with carefully curated data to reason over long recordings of speech,
+          sound, and music. TEMPO teaches them when things happen. VIBE turns video and text
+          into music.
         </p>
         <p class="mission-body">
-          We are actively expanding beyond audio into full omni-modal intelligence. MMOU and EgoAVU push reasoning over long, complex
-          video. Through open-source models, rigorous benchmarks like MMAU and MMOU, and synthetic data
-          frameworks such as Synthio, GAMMA Lab fosters transparency and collaboration — ensuring
-          audio and multimodal intelligence remains inclusive, impactful, and accessible worldwide.
+          Our lab also works on thoughtful, comprehensive evaluation of audio and multimodal AI.
+          MMAU, MMAU-Pro, MMOU, and TORUS test understanding across audio and video.
+          DuplexWorld and DuplexWorld-Omni put live voice and audio-visual agents through
+          everyday tasks.
         </p>
       </div>
-
+      </div>
     </div>
-  </div>
-</section>
 
-<!-- ── Industry collaborations ────────────────────────────────── -->
-<section aria-labelledby="collab-label">
-  <div class="container">
-    <span class="section-label" id="collab-label">Industry Collaborations</span>
-    <div class="collab-marquee-wrap" aria-label="Industry collaborators">
-      <div class="collab-track" id="collab-track">
-        <!-- set 1 -->
+    <div class="about-collab" aria-labelledby="collab-label">
+      <span class="section-label" id="collab-label">Industry Collaborations</span>
+      <div class="collab-grid reveal" aria-label="Industry collaborators">
         <div class="collab-item logo-dark"><img src="assets/logos/nvidia.png" alt="NVIDIA" loading="lazy"><span class="collab-item-name">NVIDIA</span></div>
         <div class="collab-item"><img src="assets/logos/meta.png" alt="Meta" loading="lazy"><span class="collab-item-name">Meta</span></div>
         <div class="collab-item"><img src="assets/logos/google.webp" alt="Google" loading="lazy"><span class="collab-item-name">Google</span></div>
@@ -158,26 +159,9 @@
         <div class="collab-item logo-square"><img src="assets/logos/scaleai.png" alt="Scale AI" loading="lazy"><span class="collab-item-name">Scale AI</span></div>
         <div class="collab-item logo-square logo-rounded"><img src="assets/logos/sesame.png" alt="Sesame" loading="lazy"><span class="collab-item-name">Sesame</span></div>
         <div class="collab-item logo-dark"><img src="assets/logos/centific.svg" alt="Centific" loading="lazy"><span class="collab-item-name">Centific</span></div>
-        <!-- set 2 -->
-        <div class="collab-item logo-dark" aria-hidden="true"><img src="assets/logos/nvidia.png" alt="" loading="lazy"><span class="collab-item-name">NVIDIA</span></div>
-        <div class="collab-item" aria-hidden="true"><img src="assets/logos/meta.png" alt="" loading="lazy"><span class="collab-item-name">Meta</span></div>
-        <div class="collab-item" aria-hidden="true"><img src="assets/logos/google.webp" alt="" loading="lazy"><span class="collab-item-name">Google</span></div>
-        <div class="collab-item" aria-hidden="true"><img src="assets/logos/adobe.png" alt="" loading="lazy"><span class="collab-item-name">Adobe</span></div>
-        <div class="collab-item logo-dark" aria-hidden="true"><img src="assets/logos/dolby.png" alt="" loading="lazy"><span class="collab-item-name">Dolby</span></div>
-        <div class="collab-item logo-square" aria-hidden="true"><img src="assets/logos/scaleai.png" alt="" loading="lazy"><span class="collab-item-name">Scale AI</span></div>
-        <div class="collab-item logo-square logo-rounded" aria-hidden="true"><img src="assets/logos/sesame.png" alt="" loading="lazy"><span class="collab-item-name">Sesame</span></div>
-        <div class="collab-item logo-dark" aria-hidden="true"><img src="assets/logos/centific.svg" alt="" loading="lazy"><span class="collab-item-name">Centific</span></div>
-        <!-- set 3 — extra copy ensures no gap on ultrawide screens -->
-        <div class="collab-item logo-dark" aria-hidden="true"><img src="assets/logos/nvidia.png" alt="" loading="lazy"><span class="collab-item-name">NVIDIA</span></div>
-        <div class="collab-item" aria-hidden="true"><img src="assets/logos/meta.png" alt="" loading="lazy"><span class="collab-item-name">Meta</span></div>
-        <div class="collab-item" aria-hidden="true"><img src="assets/logos/google.webp" alt="" loading="lazy"><span class="collab-item-name">Google</span></div>
-        <div class="collab-item" aria-hidden="true"><img src="assets/logos/adobe.png" alt="" loading="lazy"><span class="collab-item-name">Adobe</span></div>
-        <div class="collab-item logo-dark" aria-hidden="true"><img src="assets/logos/dolby.png" alt="" loading="lazy"><span class="collab-item-name">Dolby</span></div>
-        <div class="collab-item logo-square" aria-hidden="true"><img src="assets/logos/scaleai.png" alt="" loading="lazy"><span class="collab-item-name">Scale AI</span></div>
-        <div class="collab-item logo-square logo-rounded" aria-hidden="true"><img src="assets/logos/sesame.png" alt="" loading="lazy"><span class="collab-item-name">Sesame</span></div>
-        <div class="collab-item logo-dark" aria-hidden="true"><img src="assets/logos/centific.svg" alt="" loading="lazy"><span class="collab-item-name">Centific</span></div>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -200,7 +184,7 @@
       <!-- set 1 -->
       <a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener" class="paper-card paper-marquee-card">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Audio-Visual</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Jayakumar et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -224,7 +208,7 @@
       </a>
       <a href="https://arxiv.org/abs/2608.30125" target="_blank" rel="noopener" class="paper-card paper-marquee-card">
         <div class="badge-row"><span class="venue-badge">EMNLP 2026</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/vibe.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">VIBE: Video Instruction-aligned Background Music Generation</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/vibe.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">VIBE: Video Instruction-aligned Background Music Generation</div>
         <div class="badge-row"><span class="tag">Generation</span><span class="tag">Multimodal</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Lokegaonkar et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -237,13 +221,13 @@
       </a>
       <a href="https://arxiv.org/abs/2608.10716" target="_blank" rel="noopener" class="paper-card paper-marquee-card">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld: Can Voice Agents Help You Get Through the Day?</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld: Can Voice Agents Help You Get Through the Day?</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Voice Agents</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Rajgarhia et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
       <a href="https://arxiv.org/abs/2607.28896" target="_blank" rel="noopener" class="paper-card paper-marquee-card">
         <div class="badge-row"><span class="venue-badge">EMNLP SALMA Workshop 2026</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/torus.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">TORUS: A Test of Rendering-Understanding Self-Coherence for Unified Audio Models</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/torus.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">TORUS: A Test of Rendering-Understanding Self-Coherence for Unified Audio Models</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Unified Audio</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Rajgarhia et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -263,7 +247,7 @@
       <!-- set 2 (duplicate for seamless loop) -->
       <a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Audio-Visual</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Jayakumar et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -287,7 +271,7 @@
       </a>
       <a href="https://arxiv.org/abs/2608.30125" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge">EMNLP 2026</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/vibe.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">VIBE: Video Instruction-aligned Background Music Generation</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/vibe.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">VIBE: Video Instruction-aligned Background Music Generation</div>
         <div class="badge-row"><span class="tag">Generation</span><span class="tag">Multimodal</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Lokegaonkar et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -300,13 +284,13 @@
       </a>
       <a href="https://arxiv.org/abs/2608.10716" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld: Can Voice Agents Help You Get Through the Day?</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld: Can Voice Agents Help You Get Through the Day?</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Voice Agents</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Rajgarhia et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
       <a href="https://arxiv.org/abs/2607.28896" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge">EMNLP SALMA Workshop 2026</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/torus.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">TORUS: A Test of Rendering-Understanding Self-Coherence for Unified Audio Models</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/torus.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">TORUS: A Test of Rendering-Understanding Self-Coherence for Unified Audio Models</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Unified Audio</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Rajgarhia et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -326,7 +310,7 @@
       <!-- set 3 (duplicate for seamless loop) -->
       <a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Audio-Visual</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Jayakumar et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -350,7 +334,7 @@
       </a>
       <a href="https://arxiv.org/abs/2608.30125" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge">EMNLP 2026</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/vibe.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">VIBE: Video Instruction-aligned Background Music Generation</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/vibe.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">VIBE: Video Instruction-aligned Background Music Generation</div>
         <div class="badge-row"><span class="tag">Generation</span><span class="tag">Multimodal</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Lokegaonkar et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -363,13 +347,13 @@
       </a>
       <a href="https://arxiv.org/abs/2608.10716" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld: Can Voice Agents Help You Get Through the Day?</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld: Can Voice Agents Help You Get Through the Day?</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Voice Agents</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Rajgarhia et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
       <a href="https://arxiv.org/abs/2607.28896" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge">EMNLP SALMA Workshop 2026</span></div>
-        <div class="paper-card-title serif"><img src="assets/model_logos/torus.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">TORUS: A Test of Rendering-Understanding Self-Coherence for Unified Audio Models</div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/torus.webp" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">TORUS: A Test of Rendering-Understanding Self-Coherence for Unified Audio Models</div>
         <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Unified Audio</span></div>
         <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Rajgarhia et al.</span><span class="paper-card-arrow">→</span></div>
       </a>
@@ -568,7 +552,7 @@
           <div class="timeline-item">
             <span class="timeline-date">Dec 2026</span>
             <div class="timeline-content">
-              <img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1em;vertical-align:-0.18em;margin-right:5px;"><a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener">DuplexWorld-Omni</a> released —
+              <img src="assets/model_logos/duplex_world_omni.webp" alt="" style="display:inline-block;height:1em;vertical-align:-0.18em;margin-right:5px;"><a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener">DuplexWorld-Omni</a> released —
               a live benchmark for full-duplex audio-visual agents: 360 three-stage tasks across five simulated worlds, with 1,133 hours of live evaluation over nine systems. <a href="https://duplexworld.github.io/omni/" target="_blank" rel="noopener">Project page ↗</a>
             </div>
           </div>
@@ -584,7 +568,7 @@
           <div class="timeline-item">
             <span class="timeline-date">Aug 2026</span>
             <div class="timeline-content">
-              <img src="assets/model_logos/duplex_world.png" alt="" style="display:inline-block;height:1em;vertical-align:-0.18em;margin-right:5px;"><a href="https://arxiv.org/abs/2608.10716" target="_blank" rel="noopener">DuplexWorld</a> released —
+              <img src="assets/model_logos/duplex_world.webp" alt="" style="display:inline-block;height:1em;vertical-align:-0.18em;margin-right:5px;"><a href="https://arxiv.org/abs/2608.10716" target="_blank" rel="noopener">DuplexWorld</a> released —
               a benchmark for speech-to-speech voice agents across six real-world domains, evaluating agentic, conversational, and speech-naturalness quality over 156 scenarios and 350+ hours of dialogue. <a href="https://duplexworld.github.io/" target="_blank" rel="noopener">Project page ↗</a>
             </div>
           </div>
@@ -592,7 +576,7 @@
           <div class="timeline-item">
             <span class="timeline-date">Jul 2026</span>
             <div class="timeline-content">
-              <img src="assets/model_logos/torus.png" alt="" style="display:inline-block;height:1em;vertical-align:-0.18em;margin-right:5px;"><a href="https://arxiv.org/abs/2607.28896" target="_blank" rel="noopener">TORUS</a> released —
+              <img src="assets/model_logos/torus.webp" alt="" style="display:inline-block;height:1em;vertical-align:-0.18em;margin-right:5px;"><a href="https://arxiv.org/abs/2607.28896" target="_blank" rel="noopener">TORUS</a> released —
               the first self-coherence benchmark for unified audio models, testing whether a model's generation and understanding heads agree about the same audio. <a href="https://torus-benchmark.github.io/" target="_blank" rel="noopener">Project page ↗</a>
             </div>
           </div>
@@ -827,10 +811,10 @@
 <!-- ── Scripts ────────────────────────────────────────────────── -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="js/theme.js"></script>
-<script src="js/hero.js"></script>
+<script src="js/hero.js?v=20261223b"></script>
 <script src="js/reveal.js"></script>
 <script src="js/marquee.js?v=20260926"></script>
-<script src="js/downloads.js"></script>
+<script src="js/downloads.js?v=20261224"></script>
 
 </body>
 </html>
