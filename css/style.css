@@ -387,6 +387,21 @@ section + section { border-top: 1px solid var(--border); }
 }
 .resource-pill:hover .pill-name { color: var(--accent); }
 .resource-pill:hover .pill-desc { color: var(--t2); }
+.pill-dl {
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+  opacity: 0.85;
+  line-height: 1.2;
+}
+.pill-dl::before {
+  content: "↓ ";
+  font-weight: 700;
+}
+.resource-pill:hover .pill-dl { opacity: 1; }
 
 .hero-canvas-wrap {
   position: relative;

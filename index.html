@@ -11,7 +11,7 @@
     (function(){var t=localStorage.getItem('gamma-theme');if(!t)t=window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);})();
   </script>
 
-  <link rel="stylesheet" href="css/style.css?v=20260926">
+  <link rel="stylesheet" href="css/style.css?v=20261223">
 </head>
 <body>
 
@@ -64,31 +64,31 @@
       <div class="hero-pill-row">
         <span class="hero-pill-label">Open Models</span>
         <div class="hero-pill-list">
-          <a href="https://vibe-text-video-to-music-generation.github.io/vibe/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">VIBE</span><span class="pill-desc">Text+video-to-music model</span></a>
-          <a href="https://kaousheik-26.github.io/tempo" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">TEMPO</span><span class="pill-desc">Audio timestamping model</span></a>
-          <a href="https://avflamingo.pages.dev/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">AV-Flamingo</span><span class="pill-desc">AV-LLM</span></a>
-          <a href="https://afnext-umd-nvidia.github.io/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">AF-Next</span><span class="pill-desc">LALM</span></a>
-          <a href="https://musicflamingo-nv-umd.github.io/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">Music Flamingo</span><span class="pill-desc">Music LLM</span></a>
-          <a href="https://arxiv.org/abs/2507.08128" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">AF3</span><span class="pill-desc">LALM</span></a>
-          <a href="https://arxiv.org/abs/2503.03983" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">AF2</span><span class="pill-desc">LALM</span></a>
-          <a href="https://huggingface.co/spaces/sonalkum/GAMA" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">GAMA</span><span class="pill-desc">LALM</span></a>
+          <a href="https://vibe-text-video-to-music-generation.github.io/vibe/" class="resource-pill" data-hf="models/aryanvibhosale/vibe" target="_blank" rel="noopener"><span class="pill-name">VIBE</span><span class="pill-desc">Text+video-to-music model</span></a>
+          <a href="https://kaousheik-26.github.io/tempo" class="resource-pill" data-hf="models/Kaousheik/tempo-rl-multitask models/Kaousheik/tempo-rl-singletask-music models/Kaousheik/tempo-sft-stage1 models/Kaousheik/tempo-sft-stage1-2 models/Kaousheik/tempo-sft-stage2-realonly models/Kaousheik/tempo-ablation-naive models/Kaousheik/tempo-ablation-loss models/Kaousheik/tempo-ablation-projector models/Kaousheik/tempo-ablation-both" target="_blank" rel="noopener"><span class="pill-name">TEMPO</span><span class="pill-desc">Audio timestamping model</span></a>
+          <a href="https://avflamingo.pages.dev/" class="resource-pill" data-hf="models/nvidia/nemotron-labs-audio-visual-flamingo-hf" target="_blank" rel="noopener"><span class="pill-name">AV-Flamingo</span><span class="pill-desc">AV-LLM</span></a>
+          <a href="https://afnext-umd-nvidia.github.io/" class="resource-pill" data-hf="models/nvidia/audio-flamingo-next-hf models/nvidia/audio-flamingo-next-think-hf models/nvidia/audio-flamingo-next-captioner-hf" target="_blank" rel="noopener"><span class="pill-name">AF-Next</span><span class="pill-desc">LALM</span></a>
+          <a href="https://musicflamingo-nv-umd.github.io/" class="resource-pill" data-hf="models/nvidia/music-flamingo-hf models/nvidia/music-flamingo-2601-hf models/nvidia/music-flamingo-think-2601-hf" target="_blank" rel="noopener"><span class="pill-name">Music Flamingo</span><span class="pill-desc">Music LLM</span></a>
+          <a href="https://arxiv.org/abs/2507.08128" class="resource-pill" data-hf="models/nvidia/audio-flamingo-3 models/nvidia/audio-flamingo-3-hf models/nvidia/audio-flamingo-3-chat" target="_blank" rel="noopener"><span class="pill-name">AF3</span><span class="pill-desc">LALM</span></a>
+          <a href="https://arxiv.org/abs/2503.03983" class="resource-pill" data-hf="models/nvidia/audio-flamingo-2 models/nvidia/audio-flamingo-2-0.5B models/nvidia/audio-flamingo-2-1.5B models/nvidia/audio-flamingo-2-SoundCoT" target="_blank" rel="noopener"><span class="pill-name">AF2</span><span class="pill-desc">LALM</span></a>
+          <a href="https://huggingface.co/spaces/sonalkum/GAMA" class="resource-pill" data-hf="models/sonalkum/GAMA" target="_blank" rel="noopener"><span class="pill-name">GAMA</span><span class="pill-desc">LALM</span></a>
         </div>
       </div>
       <div class="hero-pill-row">
         <span class="hero-pill-label">Datasets</span>
         <div class="hero-pill-list">
+          <a href="https://duplexworld.github.io/omni/" class="resource-pill" data-hf="datasets/CentificResearchLab/duplex-world-omni" target="_blank" rel="noopener"><span class="pill-name">DuplexWorld-Omni</span><span class="pill-desc">Audio-visual agent benchmark</span></a>
           <a href="https://duplexworld.github.io/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">DuplexWorld</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://duplexworld.github.io/omni/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">DuplexWorld-Omni</span><span class="pill-desc">Audio-visual agent benchmark</span></a>
           <a href="http://dsb-dg.github.io/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">DuplexSpeechBench</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://huggingface.co/datasets/puneetUMD/APEX-Voice" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">APEX-Voice</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://huggingface.co/datasets/puneetUMD/DSB-IFEval" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">DuplexSpeechBench-IFEval</span><span class="pill-desc">Voice-agent benchmark</span></a>
-          <a href="https://torus-benchmark.github.io/" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">TORUS</span><span class="pill-desc">Unified-audio benchmark</span></a>
-          <a href="https://huggingface.co/datasets/gamma-lab-umd/counterfactual-av-eval" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">CounterFactual AV Eval</span><span class="pill-desc">Audio-visual benchmark</span></a>
-          <a href="https://huggingface.co/datasets/aseth125/audio-hallucination-attack" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">AHA</span><span class="pill-desc">Audio hallucination benchmark</span></a>
-          <a href="https://huggingface.co/datasets/nvidia/MMOU" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">MMOU</span><span class="pill-desc">Omni-modal video benchmark</span></a>
-          <a href="https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">MMAU-Pro</span><span class="pill-desc">Audio understanding benchmark</span></a>
-          <a href="https://huggingface.co/datasets/gamma-lab-umd/multivox" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">MultiVox</span><span class="pill-desc">Voice assistant benchmark</span></a>
-          <a href="https://github.com/Sakshi113/mmau" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">MMAU</span><span class="pill-desc">Audio understanding benchmark</span></a>
+          <a href="https://huggingface.co/datasets/puneetUMD/APEX-Voice" class="resource-pill" data-hf="datasets/puneetUMD/APEX-Voice" target="_blank" rel="noopener"><span class="pill-name">APEX-Voice</span><span class="pill-desc">Voice-agent benchmark</span></a>
+          <a href="https://huggingface.co/datasets/puneetUMD/DSB-IFEval" class="resource-pill" data-hf="datasets/puneetUMD/DSB-IFEval" target="_blank" rel="noopener"><span class="pill-name">DuplexSpeechBench-IFEval</span><span class="pill-desc">Voice-agent benchmark</span></a>
+          <a href="https://torus-benchmark.github.io/" class="resource-pill" data-hf="datasets/CentificResearchLab/torus" target="_blank" rel="noopener"><span class="pill-name">TORUS</span><span class="pill-desc">Unified-audio benchmark</span></a>
+          <a href="https://huggingface.co/datasets/gamma-lab-umd/counterfactual-av-eval" class="resource-pill" data-hf="datasets/gamma-lab-umd/counterfactual-av-eval" target="_blank" rel="noopener"><span class="pill-name">CounterFactual AV Eval</span><span class="pill-desc">Audio-visual benchmark</span></a>
+          <a href="https://huggingface.co/datasets/aseth125/audio-hallucination-attack" class="resource-pill" data-hf="datasets/aseth125/audio-hallucination-attack" target="_blank" rel="noopener"><span class="pill-name">AHA</span><span class="pill-desc">Audio hallucination benchmark</span></a>
+          <a href="https://huggingface.co/datasets/nvidia/MMOU" class="resource-pill" data-hf="datasets/nvidia/MMOU datasets/sonalkum/MMOU-Videos" target="_blank" rel="noopener"><span class="pill-name">MMOU</span><span class="pill-desc">Omni-modal video benchmark</span></a>
+          <a href="https://huggingface.co/datasets/gamma-lab-umd/MMAU-Pro" class="resource-pill" data-hf="datasets/gamma-lab-umd/MMAU-Pro" target="_blank" rel="noopener"><span class="pill-name">MMAU-Pro</span><span class="pill-desc">Audio understanding benchmark</span></a>
+          <a href="https://huggingface.co/datasets/gamma-lab-umd/multivox" class="resource-pill" data-hf="datasets/gamma-lab-umd/multivox" target="_blank" rel="noopener"><span class="pill-name">MultiVox</span><span class="pill-desc">Voice assistant benchmark</span></a>
+          <a href="https://github.com/Sakshi113/mmau" class="resource-pill" data-hf="datasets/gamma-lab-umd/MMAU-test-mini datasets/gamma-lab-umd/MMAU-test" target="_blank" rel="noopener"><span class="pill-name">MMAU</span><span class="pill-desc">Audio understanding benchmark</span></a>
           <a href="https://github.com/Sreyan88/CompA" class="resource-pill" target="_blank" rel="noopener"><span class="pill-name">CompA</span><span class="pill-desc">Audio-language benchmark</span></a>
         </div>
       </div>
@@ -198,6 +198,12 @@
     <div class="paper-marquee-track">
 
       <!-- set 1 -->
+      <a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener" class="paper-card paper-marquee-card">
+        <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
+        <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Audio-Visual</span></div>
+        <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Jayakumar et al.</span><span class="paper-card-arrow">→</span></div>
+      </a>
       <a href="https://arxiv.org/abs/2610.05610" target="_blank" rel="noopener" class="paper-card paper-marquee-card">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
         <div class="paper-card-title serif">SEA-LM: Egocentric Spatial Audio Understanding for Wearable Microphone Arrays</div>
@@ -255,6 +261,12 @@
       </a>
 
       <!-- set 2 (duplicate for seamless loop) -->
+      <a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
+        <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
+        <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Audio-Visual</span></div>
+        <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Jayakumar et al.</span><span class="paper-card-arrow">→</span></div>
+      </a>
       <a href="https://arxiv.org/abs/2610.05610" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
         <div class="paper-card-title serif">SEA-LM: Egocentric Spatial Audio Understanding for Wearable Microphone Arrays</div>
@@ -312,6 +324,12 @@
       </a>
 
       <!-- set 3 (duplicate for seamless loop) -->
+      <a href="https://arxiv.org/abs/2612.14354" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
+        <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
+        <div class="paper-card-title serif"><img src="assets/model_logos/duplex_world_omni.png" alt="" style="display:inline-block;height:1.15em;vertical-align:-0.2em;margin-right:8px;">DuplexWorld-Omni: Live Benchmarking of Full-Duplex Audio-Visual Agents on Everyday Tasks</div>
+        <div class="badge-row"><span class="tag">Benchmarks</span><span class="tag">Audio-Visual</span></div>
+        <div class="paper-card-bottom"><span class="paper-card-meta">Bhosale, Jayakumar et al.</span><span class="paper-card-arrow">→</span></div>
+      </a>
       <a href="https://arxiv.org/abs/2610.05610" target="_blank" rel="noopener" class="paper-card paper-marquee-card" aria-hidden="true">
         <div class="badge-row"><span class="venue-badge" style="background:transparent;border-color:var(--border2);color:var(--t3);">Preprint</span></div>
         <div class="paper-card-title serif">SEA-LM: Egocentric Spatial Audio Understanding for Wearable Microphone Arrays</div>
@@ -387,7 +405,7 @@
       <a href="research.html?theme=benchmarks" class="area-cell">
         <div class="area-icon">◎</div>
         <div class="area-name">Benchmarks &amp; Evaluation</div>
-        <div class="area-papers">TORUS · MMOU · MMAU · MMAU-Pro · CompA</div>
+        <div class="area-papers">DuplexWorld-Omni · TORUS · MMOU · MMAU · MMAU-Pro · CompA</div>
       </a>
 
       <a href="research.html?theme=audio-text" class="area-cell">
@@ -812,6 +830,7 @@
 <script src="js/hero.js"></script>
 <script src="js/reveal.js"></script>
 <script src="js/marquee.js?v=20260926"></script>
+<script src="js/downloads.js"></script>
 
 </body>
 </html>
