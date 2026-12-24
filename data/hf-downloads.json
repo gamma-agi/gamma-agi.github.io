@@ -12,7 +12,6 @@
     "datasets/gamma-lab-umd/af_skills2": 1503,
     "datasets/gamma-lab-umd/counterfactual-av-eval": 593,
     "datasets/gamma-lab-umd/multivox": 289,
-    "datasets/gamma-lab-umd/temporal-lalm": 378,
     "datasets/nvidia/AF-Chat": 3378,
     "datasets/nvidia/AF-Think": 10928,
     "datasets/nvidia/AudioSkills": 43684,
