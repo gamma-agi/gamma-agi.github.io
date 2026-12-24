@@ -47,7 +47,6 @@
     "models/nvidia/music-flamingo-2601-hf": 623706,
     "models/nvidia/music-flamingo-hf": 248669,
     "models/nvidia/music-flamingo-think-2601-hf": 10679,
-    "models/nvidia/nemotron-labs-audio-visual-flamingo-hf": 4294,
-    "models/sonalkum/GAMA": 0
+    "models/nvidia/nemotron-labs-audio-visual-flamingo-hf": 4294
   }
 }
